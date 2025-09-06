@@ -33,8 +33,8 @@ logger = logging.getLogger(__name__)
 class Config:
     # Hardcoded configuration values
     DISCORD_BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"  # Replace with your actual bot token
-    TARGET_CHANNEL_ID = 1179389333866823741   # Replace with your channel ID
-    ALLOWED_USER_IDS = {488265322772824068}   # Replace with your user ID(s)
+    TARGET_CHANNEL_ID =  6758  # Replace with your channel ID
+    ALLOWED_USER_IDS = {6956}   # Replace with your user ID(s)
     
     # CAPTCHA region coordinates (left, top, width, height)
     CAPTCHA_REGION = (845, 800, 248, 77)
